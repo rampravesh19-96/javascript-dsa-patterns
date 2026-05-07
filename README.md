@@ -2,13 +2,13 @@
 
 A pattern-based collection of JavaScript/TypeScript solutions for LeetCode problems and frontend interview utility implementations.
 
-This repository is designed to be portfolio-ready for frontend engineers who want to show practical algorithmic problem solving, TypeScript fluency, and interview preparation across both classic DSA patterns and JavaScript utility coding.
+This repository is organized for fast review, recruiter scanning, and steady interview prep. It highlights practical TypeScript fluency, strong problem-solving fundamentals, and frontend-adjacent JavaScript utility work in one clean codebase.
 
 ## Why This Repo
 
-- Shows structured problem-solving across common interview patterns
-- Shows TypeScript fluency with clean, readable implementations
-- Shows frontend interview preparation beyond framework-specific work
+- Shows problem solving across core interview patterns
+- Shows TypeScript fluency with readable, interview-explainable code
+- Shows frontend interview preparation beyond framework APIs
 - Covers both DSA and JavaScript utility coding
 
 ## Tech Stack
@@ -18,46 +18,30 @@ This repository is designed to be portfolio-ready for frontend engineers who wan
 - JavaScript
 - Data Structures & Algorithms
 
-## Pattern Coverage
-
-- Arrays & Hash Maps
-- Two Pointers
-- Sliding Window
-- Stack & Queue
-- Binary Search
-- Linked List
-- Trees
-- Heap / Priority Queue
-- Backtracking
-- Graphs
-- Intervals
-- Dynamic Programming
-- JavaScript / Frontend Utilities
-
 ## Progress
 
-Target: **210 problems**
+- Total target: `210`
+- Total problems implemented: `210`
+- Pending: `0`
 
-| Category | Target |
-| --- | ---: |
-| Arrays & Hash Maps | 27 |
-| Two Pointers | 18 |
-| Sliding Window | 13 |
-| Stack & Queue | 17 |
-| Binary Search | 15 |
-| Linked List | 15 |
-| Trees | 21 |
-| Heap / Priority Queue | 15 |
-| Backtracking | 6 |
-| Graphs | 18 |
-| Intervals | 5 |
-| Dynamic Programming | 15 |
-| JavaScript / Frontend Utilities | 21 |
-| Total | 210 |
+## Category Count
 
-Implemented in this initial version: **50**
-
-Detailed status lives in [docs/progress-tracker.md](./docs/progress-tracker.md).
+| Order | Category | Count |
+| --- | --- | ---: |
+| 01 | Arrays & Hash Map | 27 |
+| 02 | Two Pointers | 18 |
+| 03 | Sliding Window | 13 |
+| 04 | Stack & Queue | 17 |
+| 05 | Binary Search | 15 |
+| 06 | Linked List | 15 |
+| 07 | Trees | 21 |
+| 08 | Heap / Priority Queue | 15 |
+| 09 | Backtracking | 6 |
+| 10 | Graphs | 18 |
+| 11 | Intervals | 5 |
+| 12 | Dynamic Programming | 15 |
+| 13 | JavaScript / Frontend Utilities | 21 |
+| Total | All Categories | 210 |
 
 ## Featured Frontend Utility Problems
 
@@ -66,10 +50,10 @@ Detailed status lives in [docs/progress-tracker.md](./docs/progress-tracker.md).
 - Memoize
 - Promise Time Limit
 - Cache With Time Limit
-- Promise.all polyfill style
 - Flatten Deeply Nested Array
 - Group By
 - Chunk Array
+- Function Composition
 - LRU Cache
 
 ## How To Run
@@ -77,7 +61,13 @@ Detailed status lives in [docs/progress-tracker.md](./docs/progress-tracker.md).
 ```bash
 npm install
 npm run typecheck
-npm run problem src/arrays-hashmap/001-two-sum.ts
+npm run problem src/01-arrays-hashmap/001-two-sum.ts
+```
+
+You can run any individual solution file the same way:
+
+```bash
+npm run problem src/05-binary-search/163-median-of-two-sorted-arrays.ts
 ```
 
 ## Repo Structure
@@ -85,33 +75,34 @@ npm run problem src/arrays-hashmap/001-two-sum.ts
 ```text
 javascript-dsa-patterns/
 ├── docs/
+│   ├── patterns.md
+│   ├── progress-tracker.md
+│   └── study-plan.md
 ├── src/
-│   ├── arrays-hashmap/
-│   ├── two-pointers/
-│   ├── sliding-window/
-│   ├── stack-queue/
-│   ├── binary-search/
-│   ├── linked-list/
-│   ├── trees/
-│   ├── heap-priority-queue/
-│   ├── backtracking/
-│   ├── graphs/
-│   ├── intervals/
-│   ├── dynamic-programming/
-│   ├── javascript-frontend-utilities/
+│   ├── 01-arrays-hashmap/
+│   ├── 02-two-pointers/
+│   ├── 03-sliding-window/
+│   ├── 04-stack-queue/
+│   ├── 05-binary-search/
+│   ├── 06-linked-list/
+│   ├── 07-trees/
+│   ├── 08-heap-priority-queue/
+│   ├── 09-backtracking/
+│   ├── 10-graphs/
+│   ├── 11-intervals/
+│   ├── 12-dynamic-programming/
+│   ├── 13-javascript-frontend-utilities/
 │   └── utils/
 ├── package.json
 ├── tsconfig.json
 └── README.md
 ```
 
-## Repository Highlights
+## Notes
 
-- Pattern-first folder organization for fast review and revision
-- Interview-explainable TypeScript implementations with lightweight tests
-- Shared data structure utilities for linked lists, trees, and heaps
-- Frontend-oriented JavaScript coding problems commonly asked in product companies
-- Clean documentation for study planning and progress tracking
+- Every problem file includes the title, link, difficulty, pattern, approach, time complexity, space complexity, and a small `runTests()` example.
+- Premium-style questions such as `Meeting Rooms`, `Meeting Rooms II`, `Walls and Gates`, and `Number of Connected Components in an Undirected Graph` are implemented with standard interview-friendly TypeScript signatures.
+- Shared helpers live in `src/utils/` for linked lists, trees, and priority queues.
 
 ## Resume Line
 

@@ -8,6 +8,7 @@
     "problem": "tsx"
   },
   "devDependencies": {
+    "@types/node": "^24.7.2",
     "tsx": "^4.20.3",
     "typescript": "^5.9.3"
   }
