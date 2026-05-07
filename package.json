@@ -1,0 +1,14 @@
+{
+  "name": "javascript-dsa-patterns",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pattern-based JavaScript and TypeScript DSA solutions with frontend utility interview problems.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "problem": "tsx"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.3"
+  }
+}
